@@ -14,6 +14,4 @@ RDDs are the fundamental data structure of Spark, enabling distributed data proc
 - Word count implementation using RDDs  
 - Lazy evaluation in RDDs  
 
----
 
-## 📂 Project Structure
